@@ -1,0 +1,5 @@
+Chuỗi lệnh để cài đặt `certbot` và `python3-certbot-nginx` trên Ubuntu:
+sudo apt update
+sudo apt install -y certbot python3-certbot-nginx
+
+sudo certbot --nginx -d api.my-ecommerce.com --non-interactive --agree-tos -m admin@my-ecommerce.com --redirect

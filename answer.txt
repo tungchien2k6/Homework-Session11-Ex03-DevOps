@@ -1,0 +1,5 @@
+Có 2 cách để thiết lập tự động gia hạn certbot:
+1. systemd timer:
+sudo systemctl status certbot.timer
+2. cronjob:
+0 3 * * * /usr/bin/certbot renew --quiet --deploy-hook "systemctl reload nginx"
